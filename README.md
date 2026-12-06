@@ -1,7 +1,7 @@
 <div align="center">
   
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=33F78E&center=true&vCenter=true&width=600&height=50&lines=IT+Support+Specialist;Network+Administrator;Cybersecurity+Enthusiast" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=33F78E&center=true&vCenter=true&width=600&height=50&lines=Network+Infrastructure+Technician;Network+Administrator;Cybersecurity+Enthusiast" alt="Typing SVG" />
   </a>
 
   <br>
@@ -28,7 +28,7 @@ luka@it-ops:~$ cat about_me.txt
 Result-oriented IT Professional with comprehensive experience in maintaining
 high-availability systems and 24/7 network infrastructure.
 
-[CURRENT]:     Technical Support Specialist @ Logosoft d.o.o.
+[CURRENT]:     Network Infrastructure Technician @ Logosoft d.o.o.
 
 [EDUCATION]:   ITAcademy Certified Network Administrator
 
@@ -39,6 +39,7 @@ high-availability systems and 24/7 network infrastructure.
 [LOCATION]:    Sarajevo, Bosnia and Herzegovina
 
 $ ls --experience
+> Logosoft d.o.o.: Network Infrastructure Technician (Core & Access Networks)
 > Logosoft d.o.o.: Technical Support Specialist (ISP & Network Diagnostics)
 > Athens d.o.o.: On-Demand IT Support Specialist (Infrastructure & Continuity)
 > BHRT: IT Support Specialist (System & Network Maintenance)

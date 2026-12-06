@@ -95,9 +95,10 @@ $ ls --experience
 
 <h3 id="awards" align="center">📜 $ sudo cat /etc/certs.log</h3>
 
-| Date        | Issuer        | Title                                                            | ID                                                                                                                   |
-| :---------- | :------------ | :--------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------- |
-| **08/2026** | **NASA**      | Nancy Grace Roman Space Telescope - Pixel Adoption (`#00059049`) | [View](https://piplicaluka.xyz/assets/certificates/nasa-roman-pixel-adoption.pdf)                                   |
+| Date        | Issuer                        | Title                                                            | ID                                                                                                                   |
+| :---------- | :---------------------------- | :--------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------- |
+| **12/2026** | **Cisco Networking Academy**  | Getting Started with Cisco Packet Tracer                         | [View](https://www.netacad.com/recognitions/verify/f948d310-ed69-4154-a7d2-719e1fd49b7f)                             |
+| **08/2026** | **NASA**                      | Nancy Grace Roman Space Telescope - Pixel Adoption (`#00059049`) | [View](https://piplicaluka.xyz/assets/certificates/nasa-roman-pixel-adoption.pdf)                                   |
 | **06/2026** | **Anthropic** | Claude with Google Cloud's Vertex AI                             | [View](https://verify.skilljar.com/c/eh4i4bvuwveo)                                                                   |
 | **05/2026** | **Anthropic** | Claude with Amazon Bedrock                                       | [View](https://verify.skilljar.com/c/4rz6i7e2ddwj)                                                                   |
 | **05/2026** | **Anthropic** | Introduction to subagents                                        | [View](https://verify.skilljar.com/c/7vt5hsrwqrym)                                                                   |

@@ -28,7 +28,7 @@ luka@it-ops:~$ cat about_me.txt
 Result-oriented IT Professional with comprehensive experience in maintaining
 high-availability systems and 24/7 network infrastructure.
 
-[CURRENT]:     Network Infrastructure Technician @ Logosoft d.o.o.
+[CURRENT]:     Network Technician @ Logosoft d.o.o.
 
 [EDUCATION]:   ITAcademy Certified Network Administrator
 
@@ -39,7 +39,7 @@ high-availability systems and 24/7 network infrastructure.
 [LOCATION]:    Sarajevo, Bosnia and Herzegovina
 
 $ ls --experience
-> Logosoft d.o.o.: Network Infrastructure Technician (Core & Access Networks)
+> Logosoft d.o.o.: Network Technician (Core & Access Networks)
 > Logosoft d.o.o.: Technical Support Specialist (ISP & Network Diagnostics)
 > Athens d.o.o.: On-Demand IT Support Specialist (Infrastructure & Continuity)
 > BHRT: IT Support Specialist (System & Network Maintenance)
@@ -95,31 +95,31 @@ $ ls --experience
 
 <h3 id="awards" align="center">📜 $ sudo cat /etc/certs.log</h3>
 
-| Date        | Issuer                        | Title                                                            | ID                                                                                                                   |
-| :---------- | :---------------------------- | :--------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------- |
-| **12/2026** | **Cisco Networking Academy**  | Getting Started with Cisco Packet Tracer                         | [View](https://www.netacad.com/recognitions/verify/f948d310-ed69-4154-a7d2-719e1fd49b7f)                             |
-| **08/2026** | **NASA**                      | Nancy Grace Roman Space Telescope - Pixel Adoption (`#00059049`) | [View](https://piplicaluka.xyz/assets/certificates/nasa-roman-pixel-adoption.pdf)                                   |
-| **06/2026** | **Anthropic** | Claude with Google Cloud's Vertex AI                             | [View](https://verify.skilljar.com/c/eh4i4bvuwveo)                                                                   |
-| **05/2026** | **Anthropic** | Claude with Amazon Bedrock                                       | [View](https://verify.skilljar.com/c/4rz6i7e2ddwj)                                                                   |
-| **05/2026** | **Anthropic** | Introduction to subagents                                        | [View](https://verify.skilljar.com/c/7vt5hsrwqrym)                                                                   |
-| **05/2026** | **Anthropic** | Introduction to agent skills                                     | [View](https://verify.skilljar.com/c/3yyanaavciqh)                                                                   |
-| **04/2026** | **Anthropic** | Model Context Protocol: Advanced Topics                          | [View](https://verify.skilljar.com/c/qcr4p26gbr5f)                                                                   |
-| **04/2026** | **Anthropic** | Introduction to Model Context Protocol                           | [View](https://verify.skilljar.com/c/9crf66tdctee)                                                                   |
-| **04/2026** | **Anthropic** | Claude with the Anthropic API                                    | [View](https://verify.skilljar.com/c/rybcypayv8ac)                                                                   |
-| **04/2026** | **Anthropic** | Claude Code 101                                                  | [View](https://verify.skilljar.com/c/rnshycshdz5h)                                                                   |
-| **04/2026** | **Anthropic** | Claude Code in Action                                            | [View](https://verify.skilljar.com/c/ji5t4xcgyydv)                                                                   |
-| **04/2026** | **Anthropic** | AI Fluency: Framework & Foundations                              | [View](https://verify.skilljar.com/c/8m6fqu3536cn)                                                                   |
-| **03/2026** | **Anthropic** | Introduction to Claude Cowork                                    | [View](https://verify.skilljar.com/c/tojgzovv2uvp)                                                                   |
-| **03/2026** | **Anthropic** | Claude 101                                                       | [View](https://verify.skilljar.com/c/j6em582ajo5f)                                                                   |
-| **09/2025** | **EF SET**    | English Certificate **(C2 Proficient)**                          | [View](https://cert.efset.org/asXQW4)                                                                                |
-| **05/2022** | **Udemy**     | The Complete Python Hacking Course: Beginner to Advanced         | [View](https://www.udemy.com/certificate/UC-8aea5973-75b9-45f4-ac48-c2b3542c071e/)                                   |
-| **01/2022** | **Udemy**     | Learn to Code with Python 3                                      | [View](https://www.udemy.com/certificate/UC-b268fbf0-8a81-4575-97a3-75876f56ab12/)                                   |
-| **05/2021** | **TryHackMe** | Web Fundamentals Learning Path                                   | [View](https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-CMQJCBRKFN.pdf)                                 |
-| **05/2021** | **TryHackMe** | Offensive Pentesting Learning Path                               | [View](https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-EUR7X51H4W.pdf)                                 |
-| **05/2021** | **TryHackMe** | CompTIA Pentest+ Learning Path                                   | [View](https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-VJ140KARRQ.pdf)                                 |
-| **05/2021** | **TryHackMe** | Advent of Cyber 2020                                             | [View](https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-TVKIPRVSSQ.pdf)                                 |
-| **05/2021** | **TryHackMe** | Complete Beginner Learning Path                                  | [View](https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-PV3UWE6H73.pdf)                                 |
-| **01/2021** | **ITAcademy** | **Certified Computer Network Administrator**                     | [View](https://www.link-group.eu/certificate/) `ID: 025056`                                                          |
+| Date        | Issuer                       | Title                                                            | ID                                                                                                                   |
+| :---------- | :--------------------------- | :--------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------- |
+| **12/2026** | **Cisco Networking Academy** | Getting Started with Cisco Packet Tracer                         | [View](https://www.netacad.com/recognitions/verify/f948d310-ed69-4154-a7d2-719e1fd49b7f)                             |
+| **08/2026** | **NASA**                     | Nancy Grace Roman Space Telescope - Pixel Adoption (`#00059049`) | [View](https://piplicaluka.xyz/assets/certificates/nasa-roman-pixel-adoption.pdf)                                   |
+| **06/2026** | **Anthropic**                | Claude with Google Cloud's Vertex AI                             | [View](https://verify.skilljar.com/c/eh4i4bvuwveo)                                                                   |
+| **05/2026** | **Anthropic**                | Claude with Amazon Bedrock                                       | [View](https://verify.skilljar.com/c/4rz6i7e2ddwj)                                                                   |
+| **05/2026** | **Anthropic**                | Introduction to subagents                                        | [View](https://verify.skilljar.com/c/7vt5hsrwqrym)                                                                   |
+| **05/2026** | **Anthropic**                | Introduction to agent skills                                     | [View](https://verify.skilljar.com/c/3yyanaavciqh)                                                                   |
+| **04/2026** | **Anthropic**                | Model Context Protocol: Advanced Topics                          | [View](https://verify.skilljar.com/c/qcr4p26gbr5f)                                                                   |
+| **04/2026** | **Anthropic**                | Introduction to Model Context Protocol                           | [View](https://verify.skilljar.com/c/9crf66tdctee)                                                                   |
+| **04/2026** | **Anthropic**                | Claude with the Anthropic API                                    | [View](https://verify.skilljar.com/c/rybcypayv8ac)                                                                   |
+| **04/2026** | **Anthropic**                | Claude Code 101                                                  | [View](https://verify.skilljar.com/c/rnshycshdz5h)                                                                   |
+| **04/2026** | **Anthropic**                | Claude Code in Action                                            | [View](https://verify.skilljar.com/c/ji5t4xcgyydv)                                                                   |
+| **04/2026** | **Anthropic**                | AI Fluency: Framework & Foundations                              | [View](https://verify.skilljar.com/c/8m6fqu3536cn)                                                                   |
+| **03/2026** | **Anthropic**                | Introduction to Claude Cowork                                    | [View](https://verify.skilljar.com/c/tojgzovv2uvp)                                                                   |
+| **03/2026** | **Anthropic**                | Claude 101                                                       | [View](https://verify.skilljar.com/c/j6em582ajo5f)                                                                   |
+| **09/2025** | **EF SET**                   | English Certificate **(C2 Proficient)**                          | [View](https://cert.efset.org/asXQW4)                                                                                |
+| **05/2022** | **Udemy**                    | The Complete Python Hacking Course: Beginner to Advanced         | [View](https://www.udemy.com/certificate/UC-8aea5973-75b9-45f4-ac48-c2b3542c071e/)                                   |
+| **01/2022** | **Udemy**                    | Learn to Code with Python 3                                      | [View](https://www.udemy.com/certificate/UC-b268fbf0-8a81-4575-97a3-75876f56ab12/)                                   |
+| **05/2021** | **TryHackMe**                | Web Fundamentals Learning Path                                   | [View](https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-CMQJCBRKFN.pdf)                                 |
+| **05/2021** | **TryHackMe**                | Offensive Pentesting Learning Path                               | [View](https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-EUR7X51H4W.pdf)                                 |
+| **05/2021** | **TryHackMe**                | CompTIA Pentest+ Learning Path                                   | [View](https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-VJ140KARRQ.pdf)                                 |
+| **05/2021** | **TryHackMe**                | Advent of Cyber 2020                                             | [View](https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-TVKIPRVSSQ.pdf)                                 |
+| **05/2021** | **TryHackMe**                | Complete Beginner Learning Path                                  | [View](https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-PV3UWE6H73.pdf)                                 |
+| **01/2021** | **ITAcademy**                | **Certified Computer Network Administrator**                     | [View](https://www.link-group.eu/certificate/) `ID: 025056`                                                          |
 
 <h3 align="center">🏅 $ sudo cat /etc/achievements.log</h3>
 

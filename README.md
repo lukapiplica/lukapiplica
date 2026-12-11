@@ -97,7 +97,7 @@ $ ls --experience
 
 | Date        | Issuer                       | Title                                                            | ID                                                                                                                   |
 | :---------- | :--------------------------- | :--------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------- |
-| **12/2026** | **Fortinet**                 | Breaking the Kill Chain with AI-Driven Breach Protection r07     | [View](https://training.fortinet.com/admin/tool/certificate/index.php?certificateID=9980149212LP)                   |
+| **12/2026** | **Fortinet**                 | Breaking the Kill Chain with AI-Driven Breach Protection r07     | [View](https://training.fortinet.com/admin/tool/certificate/index.php?) `ID: 9980149212LP`                  |
 | **12/2026** | **Cisco Networking Academy** | Getting Started with Cisco Packet Tracer                         | [View](https://www.netacad.com/recognitions/verify/f948d310-ed69-4154-a7d2-719e1fd49b7f)                             |
 | **08/2026** | **NASA**                     | Nancy Grace Roman Space Telescope - Pixel Adoption (`#00059049`) | [View](https://piplicaluka.xyz/assets/certificates/nasa-roman-pixel-adoption.pdf)                                   |
 | **06/2026** | **Anthropic**                | Claude with Google Cloud's Vertex AI                             | [View](https://verify.skilljar.com/c/eh4i4bvuwveo)                                                                   |

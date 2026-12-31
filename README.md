@@ -97,6 +97,10 @@ $ ls --experience
 
 | Date        | Issuer                       | Title                                                            | ID                                                                                                                   |
 | :---------- | :--------------------------- | :--------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------- |
+| **12/2026** | **Fortinet**                 | NSE 1 - Cybersecurity     | [View](https://training.fortinet.com/pluginfile.php/1/tool_certificate/issues/1798643409/3399110616LP.pdf) `ID: 3399110616LP`                  |
+| **12/2026** | **Fortinet**                 | Cybersecurity and Cloud Fundamentals 1.0     | [View](https://training.fortinet.com/pluginfile.php/1/tool_certificate/issues/1798639011/3173068290LP.pdf)                  |
+| **12/2026** | **Cisco Networking Academy** | Exploring Internet of Things with Cisco Packet Tracer                         | [View](https://www.netacad.com/recognitions/verify/2f03cbde-1ff3-4bd2-a03b-09e5a1740233)   |
+| **12/2026** | **Cisco Networking Academy** | Exploring Networking with Cisco Packet Tracer                         | [View](https://www.netacad.com/recognitions/verify/6053e370-01b1-4def-958b-bf1fb611bd37)   |
 | **12/2026** | **Fortinet**                 | Breaking the Kill Chain with AI-Driven Breach Protection r07     | [View](https://training.fortinet.com/admin/tool/certificate/index.php?) `ID: 9980149212LP`                  |
 | **12/2026** | **Cisco Networking Academy** | Getting Started with Cisco Packet Tracer                         | [View](https://www.netacad.com/recognitions/verify/f948d310-ed69-4154-a7d2-719e1fd49b7f)                             |
 | **08/2026** | **NASA**                     | Nancy Grace Roman Space Telescope - Pixel Adoption (`#00059049`) | [View](https://piplicaluka.xyz/assets/certificates/nasa-roman-pixel-adoption.pdf)                                   |

@@ -130,7 +130,7 @@ $ ls --experience
 <h3 align="center">🏅 $ gpg --verify ./credly_badges/</h3>
 
 <div align="center">
-  <a href="https://www.credly.com/users/piplica-luka">
+  <a href="https://www.credly.com/badges/84d0d335-0757-4323-b85e-4acf244a92da">
     <img src="https://images.credly.com/images/e79f9317-b3f7-4b57-a859-f24d5f25fe36/blob" width="125" alt="Linux Foundation Cybersecurity Essentials (LFC108)" />
   </a>
   &nbsp;&nbsp;&nbsp;
@@ -138,7 +138,7 @@ $ ls --experience
     <img src="https://images.credly.com/images/0dc7965b-8507-4312-9c12-1add6c50fa49/blob" width="125" alt="Fortinet NSE 1 Certified" />
   </a>
   &nbsp;&nbsp;&nbsp;
-  <a href="https://www.credly.com/users/piplica-luka">
+  <a href="https://www.credly.com/badges/98b6ca42-1f63-4dcb-97c4-70509c8d8968">
     <img src="https://images.credly.com/images/86f2702d-4c21-4d3a-af71-f581a9e62e12/blob" width="125" alt="Fortinet Cybersecurity and Cloud Fundamentals 1.0" />
   </a>
 </div>
@@ -146,7 +146,7 @@ $ ls --experience
 <br/>
 
 <p align="center">
-  <a href="https://www.credly.com/users/piplica-luka">
+  <a href="https://www.credly.com/users/lukapiplica">
     <img src="https://img.shields.io/badge/View_All_Badges-Credly_Profile-0D1117?style=for-the-badge&color=ff6b00" alt="Credly Profile" />
   </a>
 </p>

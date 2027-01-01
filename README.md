@@ -97,6 +97,7 @@ $ ls --experience
 
 | Date        | Issuer                       | Title                                                            | ID                                                                                                                   |
 | :---------- | :--------------------------- | :--------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------- |
+| **01/2027** | **Linux Foundation**         | Cybersecurity Essentials (LFC108)                                | [View](https://www.credly.com/badges/84d0d335-0757-4323-b85e-4acf244a92da/public_url)                                        |
 | **12/2026** | **Fortinet**                 | NSE 1 - Cybersecurity     | [View](https://training.fortinet.com/pluginfile.php/1/tool_certificate/issues/1798643409/3399110616LP.pdf) `ID: 3399110616LP`                  |
 | **12/2026** | **Fortinet**                 | Cybersecurity and Cloud Fundamentals 1.0     | [View](https://training.fortinet.com/pluginfile.php/1/tool_certificate/issues/1798639011/3173068290LP.pdf)                  |
 | **12/2026** | **Cisco Networking Academy** | Exploring Internet of Things with Cisco Packet Tracer                         | [View](https://www.netacad.com/recognitions/verify/2f03cbde-1ff3-4bd2-a03b-09e5a1740233)   |
@@ -125,6 +126,30 @@ $ ls --experience
 | **05/2021** | **TryHackMe**                | Advent of Cyber 2020                                             | [View](https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-TVKIPRVSSQ.pdf)                                 |
 | **05/2021** | **TryHackMe**                | Complete Beginner Learning Path                                  | [View](https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-PV3UWE6H73.pdf)                                 |
 | **01/2021** | **ITAcademy**                | **Certified Computer Network Administrator**                     | [View](https://www.link-group.eu/certificate/) `ID: 025056`                                                          |
+
+<h4 align="center">🏅 Credly Verified Badges</h4>
+
+<div align="center">
+  <a href="https://www.credly.com/users/piplica-luka">
+    <img src="https://images.credly.com/images/e79f9317-b3f7-4b57-a859-f24d5f25fe36/blob" width="125" alt="Linux Foundation Cybersecurity Essentials (LFC108)" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.credly.com/badges/2579acc6-0e35-4e70-b19d-ce16c5541aa7/public_url">
+    <img src="https://images.credly.com/images/0dc7965b-8507-4312-9c12-1add6c50fa49/blob" width="125" alt="Fortinet NSE 1 Certified" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.credly.com/users/piplica-luka">
+    <img src="https://images.credly.com/images/86f2702d-4c21-4d3a-af71-f581a9e62e12/blob" width="125" alt="Fortinet Cybersecurity and Cloud Fundamentals 1.0" />
+  </a>
+</div>
+
+<br/>
+
+<p align="center">
+  <a href="https://www.credly.com/users/piplica-luka">
+    <img src="https://img.shields.io/badge/View_All_Badges-Credly_Profile-0D1117?style=for-the-badge&color=ff6b00" alt="Credly Profile" />
+  </a>
+</p>
 
 <h3 align="center">🏅 $ sudo cat /etc/achievements.log</h3>
 

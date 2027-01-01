@@ -127,7 +127,7 @@ $ ls --experience
 | **05/2021** | **TryHackMe**                | Complete Beginner Learning Path                                  | [View](https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-PV3UWE6H73.pdf)                                 |
 | **01/2021** | **ITAcademy**                | **Certified Computer Network Administrator**                     | [View](https://www.link-group.eu/certificate/) `ID: 025056`                                                          |
 
-<h4 align="center">🏅 Credly Verified Badges</h4>
+<h3 align="center">🏅 $ gpg --verify ./credly_badges/</h3>
 
 <div align="center">
   <a href="https://www.credly.com/users/piplica-luka">
